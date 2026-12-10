@@ -19,6 +19,36 @@
       "source": "/transfers/",
       "destination": "/airport-transfer/",
       "permanent": true
+    },
+    {
+      "source": "/sgac",
+      "destination": "/singapore-arrival-card/",
+      "permanent": true
+    },
+    {
+      "source": "/sgac/",
+      "destination": "/singapore-arrival-card/",
+      "permanent": true
+    },
+    {
+      "source": "/tdac",
+      "destination": "/thailand-arrival-card/",
+      "permanent": true
+    },
+    {
+      "source": "/tdac/",
+      "destination": "/thailand-arrival-card/",
+      "permanent": true
+    },
+    {
+      "source": "/mdac",
+      "destination": "/malaysia-arrival-card/",
+      "permanent": true
+    },
+    {
+      "source": "/mdac/",
+      "destination": "/malaysia-arrival-card/",
+      "permanent": true
     }
   ],
   "rewrites": [
