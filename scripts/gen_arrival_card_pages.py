@@ -30,7 +30,6 @@ TH_GUIDE = "https://tdac.immigration.go.th/manual/en/index.html"
 MY_MAIN = "https://imigresen-online.imi.gov.my/mdac/main"
 MY_REG = "https://imigresen-online.imi.gov.my/mdac/register"
 MY_APP = "https://www.imi.gov.my/index.php/en/main-services/mdac/"
-MY_VISA = "https://malaysiavisa.imi.gov.my/"
 IN_EARR = "https://indianvisaonline.gov.in/earrival/"
 IN_AIR = "https://airsuvidha.civilaviation.gov.in/"
 
@@ -163,7 +162,6 @@ PAGES.append(dict(
    ("At the airport", "<p>Step 1: complete and submit the MDAC within 3 days before you arrive in Malaysia. Step 2: when you arrive, show your MDAC registration and verify your passport at the immigration counter.</p><p>The Immigration Department&#x27;s website also has a notice headed &quot;MDAC can now be filled directly through the MyNIISe app&quot;. See the " + A(MY_APP, "official notice") + ".</p>"),
    ("Submit only on the official MDAC site — beware of fake third-party sites", "<p>Submit only on the official MDAC site: " + A(MY_MAIN, "imigresen-online.imi.gov.my/mdac/main") + ". Beware of fake third-party sites. Check the web address before you enter any details.</p>"),
    ("Cash reminder from the official page", "<p>The official MDAC page reminds travellers that carrying cash or bearer negotiable instruments of more than USD 10,000 (equivalent) must be declared to customs. Carrying more than USD 10,000 (equivalent) in Malaysian Ringgit needs permission from Bank Negara Malaysia.</p>"),
-   ("Bangladeshi passport holders", "<p>Bangladesh is not on the official exemption list above, so Bangladeshi passport holders must submit the MDAC before arriving. Malaysia&#x27;s official eVISA site is " + A(MY_VISA, "malaysiavisa.imi.gov.my") + "; check the visa rules for your passport there before you book.</p>"),
   ],
   faq=[
    ("When should I submit the MDAC?", "Within 3 days before you arrive in Malaysia."),
@@ -182,7 +180,6 @@ PAGES.append(dict(
    ("বিমানবন্দরে", "<p>ধাপ ১: মালয়েশিয়ায় পৌঁছানোর আগের ৩ দিনের মধ্যে MDAC পূরণ করে জমা দিন। ধাপ ২: পৌঁছে ইমিগ্রেশন কাউন্টারে MDAC রেজিস্ট্রেশন দেখান এবং পাসপোর্ট যাচাই করান।</p><p>ইমিগ্রেশন বিভাগের ওয়েবসাইটে &quot;MDAC can now be filled directly through the MyNIISe app&quot; শিরোনামের একটি নোটিশও আছে। দেখুন " + A(MY_APP, "অফিসিয়াল নোটিশ") + "।</p>"),
    ("শুধু অফিসিয়াল MDAC সাইটে জমা দিন — নকল ওয়েবসাইট থেকে সাবধান", "<p>শুধু অফিসিয়াল MDAC সাইটে জমা দিন: " + A(MY_MAIN, "imigresen-online.imi.gov.my/mdac/main") + "। নকল ওয়েবসাইট থেকে সাবধান থাকুন। কোনো তথ্য দেওয়ার আগে ওয়েব ঠিকানা মিলিয়ে নিন।</p>"),
    ("নগদ টাকা নিয়ে অফিসিয়াল সতর্কতা", "<p>অফিসিয়াল MDAC পাতায় মনে করিয়ে দেওয়া হয়েছে: ১০,০০০ মার্কিন ডলারের সমমানের বেশি নগদ টাকা বা বিয়ারার নেগোশিয়েবল ইন্সট্রুমেন্ট সঙ্গে থাকলে কাস্টমসে ঘোষণা দিতে হবে। ১০,০০০ মার্কিন ডলারের সমমানের বেশি মালয়েশিয়ান রিঙ্গিত বহন করতে ব্যাংক নেগারা মালয়েশিয়ার অনুমতি লাগে।</p>"),
-   ("বাংলাদেশি পাসপোর্টধারীদের জন্য", "<p>উপরের অফিসিয়াল ছাড়ের তালিকায় বাংলাদেশ নেই, তাই বাংলাদেশি পাসপোর্টধারীদের পৌঁছানোর আগে MDAC জমা দিতে হবে। মালয়েশিয়ার অফিসিয়াল eVISA সাইট হলো " + A(MY_VISA, "malaysiavisa.imi.gov.my") + "; বুকিংয়ের আগে সেখানে আপনার পাসপোর্টের ভিসার নিয়ম দেখে নিন।</p>"),
   ],
   faq=[
    ("MDAC কখন জমা দেব?", "মালয়েশিয়ায় পৌঁছানোর আগের ৩ দিনের মধ্যে।"),
